@@ -1,0 +1,12 @@
+# test captures
+temporary screenshots/
+
+# raw source photos/videos (web-ready copies live in assets/)
+Image/
+Image Couple/
+Friends/
+cartoon/
+
+node_modules/
+.DS_Store
+Thumbs.db
