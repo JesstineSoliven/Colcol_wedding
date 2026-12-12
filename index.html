@@ -139,18 +139,6 @@
   .story{position:relative;padding:64px 0 0;overflow:hidden}
   .story .fl.tr{right:-8px;top:-6px;width:150px}
   .story-text{text-align:center;padding:0 24px;position:relative;z-index:3}
-  .story-text .btn{margin-top:24px}
-  .collage{position:relative;height:440px;margin:44px auto 0;max-width:390px}
-  .polaroid{position:absolute;background:#FCF9F4;padding:10px 10px 48px;box-shadow:var(--sh-2)}
-  .polaroid img{width:100%;height:100%;object-fit:cover}
-  .pol-a{left:20px;right:14px;top:22px;height:250px;transform:rotate(-4deg);z-index:2}
-  .pol-a img{object-position:45% 40%}
-  .pol-a figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:var(--script);font-size:30px;color:var(--ink)}
-  .pol-a figcaption svg{display:inline-block;width:16px;height:16px;vertical-align:6px;margin-left:4px}
-  .tape{position:absolute;left:-6px;top:-12px;width:78px;height:28px;transform:rotate(-28deg);background:rgba(214,196,170,.78);box-shadow:0 1px 2px rgba(60,40,20,.15)}
-  .pol-b{right:16px;top:262px;width:190px;height:170px;transform:rotate(6deg);z-index:3}
-  .pol-b img{object-position:50% 40%}
-  .collage .fl.lv{left:-10px;top:230px;width:120px;z-index:1}
   .love{position:relative;margin:30px 12px 0;border-radius:6px;overflow:hidden;box-shadow:var(--sh-2)}
   .love img{width:100%;height:auto}
 
@@ -198,20 +186,7 @@
   .who{font-size:18px;color:var(--ink);line-height:1.4;margin:10px 0 0}
   .note{font-style:italic;color:var(--muted);font-size:16px;margin:2px 0 0}
 
-  /* ---------- gallery ---------- */
-  .gallery{position:relative;padding:56px 12px 120px;text-align:center;overflow:hidden}
   /* mosaic: fixed row height, tiles span cells; "dense" back-fills gaps */
-  .gal{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:clamp(150px,44vw,240px);grid-auto-flow:dense;gap:8px;margin-top:22px}
-  .gal-item{position:relative;overflow:hidden;border:0;padding:0;border-radius:4px;cursor:zoom-in;background:var(--card-2);box-shadow:var(--sh-1)}
-  .gal-item.tall{grid-row:span 2}
-  .gal-item.wide{grid-column:span 2}
-  .gal-item.wide-sm{grid-column:span 2}
-  .gal-item img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
-  .gal-item:hover img{transform:scale(1.04)}
-  .gal-item:active img{transform:scale(1.01)}
-  .gallery .btn{margin-top:24px}
-  .gallery .fl.bl{display:none;left:-8px;bottom:-10px;width:160px}
-  .gallery .fl.br{right:-8px;bottom:-10px;width:130px}
 
   /* ---------- rsvp ---------- */
   .rsvp{position:relative;text-align:center;padding:56px 24px 56px;overflow:hidden}
@@ -308,10 +283,6 @@
   .lightbox{max-width:min(980px,calc(100vw - 24px))}
   .lightbox img{max-height:84vh;width:auto;margin:0 auto;border-radius:6px;box-shadow:var(--sh-2)}
   .lightbox .x{background:rgba(255,255,255,.88);right:8px;top:8px}
-  .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.88);color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:background-color .2s ease,transform .3s var(--ease)}
-  .lb-nav:hover{background:#fff}
-  .lb-nav:active{transform:translateY(-50%) scale(.92)}
-  .lb-prev{left:8px}.lb-next{right:8px}
   .toast{position:fixed;left:50%;bottom:24px;z-index:80;background:var(--ink);color:#F6EEE5;padding:12px 20px;border-radius:999px;font-size:15px;box-shadow:var(--sh-2);
     transform:translate(-50%,16px);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .3s ease}
   .toast.show{transform:translate(-50%,0);opacity:1}
@@ -323,7 +294,7 @@
 
   /* ---------- tablet: one centred column like the phone ---------- */
   @media (min-width:640px) and (max-width:1023px){
-    .hero,.countdown,.story,.details,.gallery,.rsvp,.gifts,.faq{max-width:600px;margin-left:auto;margin-right:auto}
+    .hero,.countdown,.story,.details,.rsvp,.gifts,.faq{max-width:600px;margin-left:auto;margin-right:auto}
     .countdown{margin-top:-26px}
     .hero .fl.br{top:calc(576px * 1.25 - 150px)}
   }
@@ -357,10 +328,9 @@
     .cd span{font-size:12px}
     .cd-see{display:block;position:absolute;right:7%;top:50%;transform:translateY(-50%) rotate(-6deg);font-family:var(--script);font-size:42px;color:#F7F1E7;white-space:nowrap}
 
-    .story{display:grid;grid-template-columns:5fr 5fr 3.2fr;gap:40px;align-items:center;max-width:1240px;margin:0 auto;padding:80px 24px 40px}
+    .story{display:grid;grid-template-columns:5fr 3.2fr;gap:56px;align-items:center;max-width:1240px;margin:0 auto;padding:80px 24px 40px}
     .story .fl.tr{display:none}
-    .collage{order:-1;margin:0;max-width:none;width:100%}
-    .story-text{text-align:left;padding:0}
+      .story-text{text-align:left;padding:0}
     .story-text .sprig{justify-content:flex-start;margin-left:-6px}
     .story-text .sprig::before{display:none}
     .story-text .copy{margin-left:0;max-width:440px}
@@ -381,12 +351,8 @@
     .ent-grid{grid-template-columns:1fr 1fr 1.2fr}
     .ent-item.wide{grid-column:auto}
 
-    .gallery{max-width:1160px;margin:0 auto;padding:80px 24px 170px}
-    .gal{grid-template-columns:repeat(3,1fr);grid-auto-rows:250px;gap:12px;max-width:960px;margin-left:auto;margin-right:auto}
-    .gal-item.wide-sm{grid-column:auto}
-    .gallery .fl.bl{display:block;width:230px}.gallery .fl.br{width:250px}
-
-    .after-gallery{display:grid;grid-template-columns:1fr 1fr;max-width:1160px;margin:0 auto;padding:0 24px;gap:24px;align-items:stretch}
+        
+    .after-gallery{display:grid;grid-template-columns:1fr 1fr;max-width:1160px;margin:0 auto;padding:64px 24px 0;gap:24px;align-items:stretch}
     .rsvp{padding:64px 40px 64px}
     .rsvp .fl.tr{width:170px}
     .rsvp,.gifts{background:linear-gradient(180deg,rgba(252,249,245,.7),rgba(248,243,236,.7));border:1px solid rgba(226,214,200,.8);border-radius:10px}
@@ -427,7 +393,7 @@
 </header>
 <!-- outside the header: its backdrop-filter would otherwise trap this fixed panel inside the bar -->
 <div class="drawer" id="drawer">
-  <a href="#home">Home</a><a href="#story">Our Story</a><a href="#details">Details</a><a href="#entourage">Entourage</a><a href="#gallery">Gallery</a><a href="#rsvp">RSVP</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a>
+  <a href="#home">Home</a><a href="#story">Our Story</a><a href="#details">Details</a><a href="#entourage">Entourage</a><a href="#rsvp">RSVP</a><a href="#gifts">Gifts</a><a href="#faq">FAQ</a>
 </div>
 
 <main>
@@ -479,17 +445,6 @@
     <div class="sprig reveal"><svg aria-hidden="true"><use href="#sprig"/></svg></div>
     <h2 class="title-serif reveal" style="margin-top:14px">Two Lives,<br>One Purpose</h2>
     <p class="copy reveal">What started as a simple friendship grew into something beautiful — a love built on faith, respect, and a shared hope for the future. Now, we are excited to begin this new chapter together, with Jehovah at the center of our lives.</p>
-    <a class="btn btn-solid reveal" href="#gallery">Read our story<svg class="go" aria-hidden="true"><use href="#arrow"/></svg></a>
-  </div>
-  <div class="collage reveal" aria-label="Photo collage">
-    <img class="fl lv flip" src="assets/corner-br.webp" alt="" aria-hidden="true">
-    <figure class="polaroid pol-a" style="margin:0">
-      <span class="tape" aria-hidden="true"></span>
-      <!-- replace: story photo -->
-      <img src="assets/couple-1.jpg" alt="Carlo and Angeline together">
-      <figcaption>CarLine<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></figcaption>
-    </figure>
-    <figure class="polaroid pol-b" style="margin:0"><img src="assets/motif-bouquet.jpg" alt="Bridal bouquet in the wedding colors"></figure>
   </div>
   <figure class="love reveal">
     <img src="assets/love-never-fails.jpg" width="1024" height="1536" loading="lazy" alt="“Love never fails.” 1 Corinthians 13:4-8 — misty Baguio pine forest framed with roses">
@@ -557,24 +512,6 @@
       <div class="ent-item wide"><p class="role">Other members<br>of the entourage</p><p class="who">Mr. Tom and Mercy Gonzales</p><p class="note">(to follow if there are more)</p></div>
     </div>
   </div>
-</section>
-
-<!-- ============ GALLERY ============ -->
-<section class="gallery" id="gallery" aria-labelledby="gal-h">
-  <h2 class="caps title-caps reveal" id="gal-h">Photo Gallery</h2>
-  <div class="sprig reveal" aria-hidden="true"><svg><use href="#sprig"/></svg></div>
-  <div class="gal reveal">
-    <!-- replace: add photos as <button class="gal-item" data-full="big.jpg"><img src="small.jpg"></button>; classes: tall (2 rows), wide (2 cols), wide-lg (2 cols on desktop) -->
-    <button class="gal-item tall" type="button" data-full="assets/hero-couple.jpg" aria-label="Open photo 1 of 6"><img src="assets/hero-couple.jpg" alt="Carlo and Angeline under warm string lights, Angeline holding red roses" loading="lazy" style="object-position:50% 62%"></button>
-    <button class="gal-item wide" type="button" data-full="assets/gallery/1.jpg" aria-label="Open photo 2 of 6"><img src="assets/gallery/1-sm.jpg" alt="Carlo and Angeline with family and friends" loading="lazy" style="object-position:50% 50%"></button>
-    <button class="gal-item" type="button" data-full="assets/gallery/angi1.jpg" aria-label="Open photo 3 of 6"><img src="assets/gallery/angi1-sm.jpg" alt="Angeline smiling in a floral dress" loading="lazy" style="object-position:52% 40%"></button>
-    <button class="gal-item" type="button" data-full="assets/gallery/carlo1.jpg" aria-label="Open photo 4 of 6"><img src="assets/gallery/carlo1-sm.jpg" alt="Carlo outdoors among the pines" loading="lazy" style="object-position:50% 35%"></button>
-    <button class="gal-item wide" type="button" data-full="assets/gallery/4.jpg" aria-label="Open photo 5 of 6"><img src="assets/gallery/4-sm.jpg" alt="Angeline with friends" loading="lazy" style="object-position:50% 45%"></button>
-    <button class="gal-item wide-sm" type="button" data-full="assets/gallery/carlo2.jpg" aria-label="Open photo 6 of 6"><img src="assets/gallery/carlo2-sm.jpg" alt="Carlo at a café table" loading="lazy" style="object-position:52% 55%"></button>
-  </div>
-  <button class="btn btn-line reveal" type="button" data-open-gallery>View more photos<svg class="go" aria-hidden="true"><use href="#arrow"/></svg></button>
-  <img class="fl bl flip" src="assets/corner-br.webp" alt="" aria-hidden="true">
-  <img class="fl br" src="assets/corner-br.webp" alt="" aria-hidden="true">
 </section>
 
 <div class="after-gallery">
@@ -650,8 +587,9 @@
     <button class="x" type="button" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
     <h3 id="rsvpTitle">Kindly Reply</h3>
     <div class="sprig" aria-hidden="true" style="margin-top:6px"><svg><use href="#sprig"/></svg></div>
-    <p class="sub">Please respond on or before December 31, 2026.</p>
+    <p class="sub">Please respond on or before December 31, 2026.<br>We'll email you a confirmation.</p>
     <label class="field"><span>Full name</span><input name="name" autocomplete="name" required placeholder="Your name"></label>
+    <label class="field"><span>Email address</span><input name="email" type="email" inputmode="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
     <div class="field" role="radiogroup" aria-label="Will you attend?">
       <span>Will you attend?</span>
       <div class="choice">
@@ -682,8 +620,6 @@
   <div style="position:relative">
     <img id="lbImg" src="" alt="">
     <button class="x" type="button" data-close aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-    <button class="lb-nav lb-prev" type="button" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-    <button class="lb-nav lb-next" type="button" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
   </div>
 </dialog>
 
@@ -818,38 +754,42 @@
 
   // ---- RSVP ----
   // Paste the Apps Script web-app URL here (see apps-script/SETUP.md). Empty = email/text fallback only.
-  const RSVP_ENDPOINT = '';
+  const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzwTjYFolAVuONI4sFm5cbXF1q88JLOrQi-gePev42BUdwsEAt6V03TKQC5POdAWBK0Ng/exec';
   const dlg = $('#rsvpDialog'), form = $('#rsvpForm'), err = $('#rsvpErr'), thanks = $('#rsvpThanks'), sendBtn = $('#rsvpSend');
   $$('[data-open-rsvp]').forEach(b => b.addEventListener('click', () => {
     setMenu(false); err.textContent = ''; form.hidden = false; thanks.hidden = true; dlg.showModal();
   }));
-  const showThanks = (attend, name) => {
+  const showThanks = (attend, name, email) => {
     $('#rsvpThanksTitle').textContent = attend === 'Joyfully accepts' ? 'See you in Baguio!' : 'Thank you for letting us know';
-    $('#rsvpThanksMsg').textContent = attend === 'Joyfully accepts'
+    $('#rsvpThanksMsg').textContent = (attend === 'Joyfully accepts'
       ? `Thank you, ${name}! Your RSVP is saved. We can't wait to celebrate with you on February 16, 2027.`
-      : `Thank you, ${name}. You'll be missed — your RSVP is saved.`;
+      : `Thank you, ${name}. You'll be missed — your RSVP is saved.`)
+      + (email ? ` A confirmation email is on its way to ${email}.` : '');
     form.reset(); form.hidden = true; thanks.hidden = false; $('.btn', thanks).focus();
   };
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const f = new FormData(form);
     const name = (f.get('name') || '').trim(), attend = f.get('attend');
+    const email = (f.get('email') || '').trim();
     if (!name) { err.textContent = 'Please enter your name.'; form.name.focus(); return; }
+    let via = (e.submitter && e.submitter.value) || 'sheet';
+    if (via === 'sheet' && !RSVP_ENDPOINT) via = 'email';
+    // the email is required for the confirmation; a guest who texts can skip it
+    if ((via !== 'sms' || email) && !/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(email)) { err.textContent = 'Please enter a valid email address.'; form.email.focus(); return; }
     if (!attend) { err.textContent = 'Please let us know if you can attend.'; return; }
     err.textContent = '';
     const guests = attend === 'Joyfully accepts' ? f.get('guests') : '0';
     const msg = (f.get('msg') || '').trim();
-    let via = (e.submitter && e.submitter.value) || 'sheet';
-    if (via === 'sheet' && !RSVP_ENDPOINT) via = 'email';
 
     if (via === 'sheet') {
       sendBtn.disabled = true; $('span', sendBtn).textContent = 'Sending…';
       try {
         // text/plain keeps this a "simple" request, so the browser skips the CORS preflight Apps Script can't answer
-        const r = await fetch(RSVP_ENDPOINT, { method: 'POST', body: JSON.stringify({ name, attend, guests, message: msg, website: f.get('website') || '', page: location.href }) });
+        const r = await fetch(RSVP_ENDPOINT, { method: 'POST', body: JSON.stringify({ name, email, attend, guests, message: msg, website: f.get('website') || '', page: location.href }) });
         const j = await r.json().catch(() => ({ ok: r.ok }));
         if (!j.ok) throw new Error(j.error || 'Request failed');
-        showThanks(attend, name);
+        showThanks(attend, name, j.emailed ? email : '');
       } catch (ex) {
         err.textContent = "Sorry, we couldn't send your RSVP. Please try again, or reply by email or text below.";
       } finally {
@@ -858,7 +798,7 @@
       return;
     }
 
-    const body = `RSVP for Carlo & Angeline's wedding (Feb 16, 2027)\n\nName: ${name}\nResponse: ${attend}\nNumber of guests: ${guests}` + (msg ? `\nMessage: ${msg}` : '');
+    const body = `RSVP for Carlo & Angeline's wedding (Feb 16, 2027)\n\nName: ${name}` + (email ? `\nEmail: ${email}` : '') + `\nResponse: ${attend}\nNumber of guests: ${guests}` + (msg ? `\nMessage: ${msg}` : '');
     window.location.href = via === 'sms'
       ? `sms:09093014110?&body=${encodeURIComponent(body)}`
       : `mailto:potato.nash895@gmail.com?subject=${encodeURIComponent('RSVP — ' + name)}&body=${encodeURIComponent(body)}`;
@@ -874,17 +814,9 @@
     say('GCash number copied: 0909 301 4110');
   }));
 
-  // ---- gallery + dress code viewer ----
-  const items = $$('.gal-item'), lb = $('#lightbox'), lbImg = $('#lbImg'), lbNav = $$('.lb-nav');
-  let cur = 0;
-  const show = n => { cur = (n + items.length) % items.length; const im = $('img', items[cur]); lbImg.src = items[cur].dataset.full || im.src; lbImg.alt = im.alt; };
-  const openLb = single => { lbNav.forEach(b => b.hidden = single); lb.showModal(); };
-  items.forEach((it, n) => it.addEventListener('click', () => { show(n); openLb(false); }));
-  $('[data-open-gallery]').addEventListener('click', () => { show(0); openLb(false); });
-  $$('[data-zoom]').forEach(b => b.addEventListener('click', () => { lbImg.src = b.dataset.zoom; lbImg.alt = $('img', b).alt; openLb(true); }));
-  $('.lb-prev').addEventListener('click', () => show(cur - 1));
-  $('.lb-next').addEventListener('click', () => show(cur + 1));
-  lb.addEventListener('keydown', e => { if (lbNav[0].hidden) return; if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
+  // ---- dress code viewer ----
+  const lb = $('#lightbox'), lbImg = $('#lbImg');
+  $$('[data-zoom]').forEach(b => b.addEventListener('click', () => { lbImg.src = b.dataset.zoom; lbImg.alt = $('img', b).alt; lb.showModal(); }));
 })();
 </script>
 </body>
